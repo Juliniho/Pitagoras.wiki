@@ -1,5 +1,6 @@
-# Picatagoras-Script-shell 
-## Comandos linux
+# Picatagoras linux
+## [[Comandos]] 
+
 ### información del sistema
 * arch: mostrar la arquitectura de la máquina (1).
 * uname -m: mostrar la arquitectura de la máquina (2).
