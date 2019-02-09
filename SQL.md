@@ -38,5 +38,38 @@
 * DROP DATABASE mydb;
 * SELECT count(1) from mitabla; da el número de registros en la tabla
 ***
+### clausulas
+* FROM	Utilizada para especificar la tabla de la cual se van a seleccionar los registros
+* GROUP BY	Utilizada para separar los registros seleccionados en grupos específicos
+* HAVING	Utilizada para expresar condición que debe satisfacer cada grupo
+* ORDER BY	Utilizada para ordenar los registros seleccionados de acuerdo con un orden específico
+* WHERE	Utilizada para determinar los registros seleccionados en la clausula FROM
+
+### Operadores-Operadores Lógicos
+Operador	Uso
+* AND	Es el “y” lógico. Evalúa dos condiciones y devuelve un valor de verdad sólo si ambas son ciertas.
+* OR	Es el “o” lógico. Evalúa dos condiciones y devuelve un valor de verdad si alguna de las dos es cierta.
+* NOT	Negación lógica. Devuelve el valor contrario de la expresión.
+
+### Operadores-Operadores de comparación
+Operador	Uso
+* <	Menor que
+* >	Mayor que
+* <>	Distinto de
+* <=	Menor o igual que
+* >=	Mayor o igual que
+* BETWEEN	Intervalo
+* LIKE	Comparación
+* In	Especificar
+
+### Funciones de agregado
+Las funciones de agregado se usan dentro de una cláusula SELECT en grupos de registros para devolver un único valor que se aplica a un grupo de registros.
+
+Comando	Descripción
+* AVG	Utilizada para calcular el promedio de los valores de un campo determinado
+* COUNT	Utilizada para devolver el número de registros de la selección
+* SUM	Utilizada para devolver la suma de todos los valores de un campo determinado
+* MAX	Utilizada para devolver el valor más alto de un campo especificado
+* MIN	Utilizada para devolver el valor más bajo de un campo especificado
 
 fuentes : https://www.odooerpcloud.com/blog/blog-1
