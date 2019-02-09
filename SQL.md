@@ -5,3 +5,6 @@
 4. select user, plugin from user;
 5. update user set plugin="mysql_native_password" where user = "root";
 6. flush privileges;
+
+
+fuentes : https://www.odooerpcloud.com/blog/blog-1
