@@ -391,5 +391,20 @@
 * chsh: cambiar el comando Shell.
 * chsh –list-shells: es un comando adecuado para saber si tienes que hacer remoto en otra terminal.
 * who -a: mostrar quien está registrado, e imprimir hora del último sistema de importación, procesos muertos, procesos de registro de sistema, procesos activos producidos por init, funcionamiento actual y últimos cambios del reloj del sistema.
+* ufw status: estado firewall ubuntu
+* ufw enable: activar firewall ubuntu
+* sudo ufw app list : listado de aplicaciones permitidas
+* sudo ufw app info "nombre de la app" : comprobar el estado de los puertos de la aplicación
+* sudo ufw allow in "nombre de la app" : autorizar al firewall estado de los puertos de la aplicación
+* sudo mysql -u root -p : login mysql por consola, -p solicita el pass
+* sudo chown -R $USER:root /var/www/ : permisos recursivos de escritura en la carpeta de instalacion para servidor apache
 
+
+## Script Shell
+### Util
+permiso de ejecución.
+chmod +x script
+
+
+[[base de datos linux]]
 fuente: https://blog.desdelinux.net/mas-de-400-comandos-para-gnulinux-que-deberias-conocer/
