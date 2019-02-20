@@ -335,6 +335,7 @@
 * iwlist scan: mostrar las redes inalámbricas.
 * iwconfig eth1: mostrar la configuración de una tarjeta de red inalámbrica.
 * whois www.example.com: buscar en base de datos Whois.
+* curl -v https://www... :
 
 ### Redes de Microsoft Windows (SAMBA)
 * nbtscan ip_addr: resolución de nombre de red bios.
