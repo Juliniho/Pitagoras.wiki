@@ -336,6 +336,7 @@
 * iwconfig eth1: mostrar la configuración de una tarjeta de red inalámbrica.
 * whois www.example.com: buscar en base de datos Whois.
 * curl -v https://www... : Decarga la url ,asi vemos que hay conexion internet si el ping esta capado
+* # cd /etc/sysconfig/network-scripts/[name ex:ifcfg-enp0s3] : configuracion de el alta de la interface en CentOS 7 server, edit campo ONBOOT=on dentro del fichero config.
 
 ### Redes de Microsoft Windows (SAMBA)
 * nbtscan ip_addr: resolución de nombre de red bios.
