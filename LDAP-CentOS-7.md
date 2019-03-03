@@ -6,8 +6,8 @@
 * cp "olcDatabase={2}hdb.ldif" "olcDatabase={3}hdb.ldif" :creando copia del archivo
 * ll : listamos el direcctorio y observamos permisos que tenemos, para convertir nuestros permisos a ldap
 * olcDatabase={3}hdb.ldif :edit archivo
-# AUTO-GENERATED FILE - DO NOT EDIT!! Use ldapmodify.
-# CRC32 12587906
+> * # AUTO-GENERATED FILE - DO NOT EDIT!! Use ldapmodify.
+> * # C32 12587906
 > * dn: olcDatabase={2}hdb
 > * objectClass: olcDatabaseConfig
 > * objectClass: olcHdbConfig
