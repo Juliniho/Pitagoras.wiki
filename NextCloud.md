@@ -24,7 +24,7 @@
 2. yes
 3. 1234 0 root (pass nueva contraseña root)
 4. confirma pass
-> Cambiar la contraseña del usuario "root".
-> Deshabilitar el acceso remoto para el usuario "root".
-> Eliminar cuentas de usuario anónimas que pueden ingresar sin necesidad de una contraseña.
+> Cambiar la contraseña del usuario "root".<br />
+> Deshabilitar el acceso remoto para el usuario "root".<br />
+> Eliminar cuentas de usuario anónimas que pueden ingresar sin necesidad de una contraseña.<br />
 > Eliminar la base de datos "test" (si existe), y todo privilegio que permita a cualquier usuario el acceso a bases de datos cuyos nombres comienzan con "test_".
