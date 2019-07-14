@@ -17,3 +17,14 @@
 ### iniciar servicio MDB
 * sytemctl start mariadb.service
 * sytemctl enable mariadb.service
+
+### ayuda a implementar las recomendaciones de seguridad 
+* mysql_secure_installation
+1. intro (pass en blanco)
+2. yes
+3. 1234 0 root (pass nueva contraseña root)
+4. confirma pass
+> Cambiar la contraseña del usuario "root".
+> Deshabilitar el acceso remoto para el usuario "root".
+> Eliminar cuentas de usuario anónimas que pueden ingresar sin necesidad de una contraseña.
+> Eliminar la base de datos "test" (si existe), y todo privilegio que permita a cualquier usuario el acceso a bases de datos cuyos nombres comienzan con "test_".
