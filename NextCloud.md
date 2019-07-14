@@ -12,3 +12,8 @@
 <p>gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB</p>
 <p>gpgcheck=1</p>
  
+* sudo yum install MariaDB-server MariaDB-client
+
+### iniciar servicio MDB
+* sytemctl start mariadb.service
+* sytemctl enable mariadb.service
