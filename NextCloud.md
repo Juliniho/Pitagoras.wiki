@@ -1,1 +1,1 @@
-## [[Install CentOS 7]]  
+## [[Install Servidor en CentOS 7]]  
