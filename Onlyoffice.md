@@ -11,7 +11,7 @@
 * Node.js: version 8.12.0 <br />
 * Redis <br />
 * RabbitMQ <br />
-## NGINX 
+### NGINX 
 [official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) <br />
 `sudo yum install yum-utils` <br />
 `edit /etc/yum.repos.d/nginx.repo and add this` <br />
@@ -28,3 +28,5 @@
 > gpgcheck=1 <br />
 > enabled=0 <br />
 > gpgkey=https://nginx.org/keys/nginx_signing.key <br />
+`sudo yum-config-manager --enable nginx-mainline` <br />
+`sudo yum install nginx`<br />
