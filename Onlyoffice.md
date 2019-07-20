@@ -1,4 +1,4 @@
-[Onlyoffice to Centos 7](https://helpcenter.onlyoffice.com/es/server/linux/document/linux-installation-centos.aspx)
+[Onlyoffice to Centos 7](https://helpcenter.onlyoffice.com/es/server/linux/document/linux-installation-centos.aspx) <br />
 # Centos 7
 * Procesador procesador de doble núcleo con una frecuencia de reloj de 2 GHz o superior
 * RAM 2 GB or more <br />
@@ -12,6 +12,6 @@
 * Redis <br />
 * RabbitMQ <br />
 ## NGINX 
-[official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) 
+[official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) <br />
 sudo yum install yum-utils <br />
 
