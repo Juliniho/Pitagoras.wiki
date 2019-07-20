@@ -128,10 +128,14 @@ run script<br />
 `firewall-cmd --zone=public --add-port=80/tcp --permanent`<br />
 `firewall-cmd --zone=public --add-port=443/tcp --permanent`<br />
 `firewall-cmd --reload`<br />
+Check<br />
+`firewall-cmd --list-all`<br />
 
 * disable SElinux<br />
 `edit /etc/selinux/config `<br />
 `SELINUX=disabled`<br />
+ckeck SELinux<br />
+`sestatus`<br />
 
 
 
