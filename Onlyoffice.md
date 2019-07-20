@@ -11,6 +11,7 @@
 * Node.js: version 8.12.0 <br />
 * Redis <br />
 * RabbitMQ <br />
+
 ### NGINX 
 [official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) <br />
 `yum -y install yum-utils` <br />
@@ -56,7 +57,8 @@
 `yum -y install epel-release` <br />
 
 ### PostgreSQL
-Install Repo RPM <br /> `yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`<br />
+Install Repo RPM <br /> 
+`yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`<br />
 `yum -y install postgresql11`<br />
 `yum -y install postgresql11-server`<br />
 
@@ -82,6 +84,23 @@ Create the PostgreSQL database and user
 `sudo -u postgres psql -c "CREATE USER onlyoffice WITH password 'onlyoffice';"`<br />
 `sudo -u postgres psql -c "GRANT ALL privileges ON DATABASE onlyoffice TO onlyoffice;"`<br />
 
+### Redis
+`yum -y install redis`<br />
+`service redis start`<br />
+`systemctl enable redis`<br />
+
+### RabbitMQ
+`yum -y install rabbitmq-server`<br />
+`service rabbitmq-server start`<br />
+`systemctl enable rabbitmq-server`<br />
+
+### Install onlyoffice document server
+install Repo RPM <br />
+`yum -y install https://download.onlyoffice.com/repo/centos/main/noarch/onlyoffice-repo.noarch.rpm`<br />
+see the version P.e <br />
+`yum install onlyoffice-documentserver`<br />
+
+Run dependent services and enable start of them on boot:
 
 
 
