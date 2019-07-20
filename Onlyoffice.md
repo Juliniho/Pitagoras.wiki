@@ -64,15 +64,25 @@ Optionally initialize the database and enable automatic start <br />
 `/usr/pgsql-11/bin/postgresql-11-setup initdb`<br />
 `systemctl enable postgresql-11`<br />
 `systemctl start postgresql-11`<br />
-`sudo chkconfig postgresql-11 on`<br />
+`chkconfig postgresql-11 on`<br />
 
 Turn on the 'trust' authentication method for IPv4 and IPv6 localhost <br />
-`edit /var/lib/pgsql/data/pg_hba.conf`<br />
+`edit /var/lib/pgsql/11/data/pg_hba.conf`<br />
 Find the host all all 127.0.0.1/32 ident string and replace it with the following one:<br />
 > host    all             all             127.0.0.1/32            trust<br />
 
 Then find the host all all ::1/128 ident string and replace it with the following one:<br />
 > host    all             all             ::1/128                 trust<br />
+
+`service postgresql-11 restart`<br />
+
+Create the PostgreSQL database and user
+`cd /tmp`<br />
+`sudo -u postgres psql -c "CREATE DATABASE onlyoffice;"`<br />
+`sudo -u postgres psql -c "CREATE USER onlyoffice WITH password 'onlyoffice';"`<br />
+`sudo -u postgres psql -c "GRANT ALL privileges ON DATABASE onlyoffice TO onlyoffice;"`<br />
+
+
 
 
 
