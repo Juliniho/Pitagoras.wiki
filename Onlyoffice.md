@@ -1,16 +1,16 @@
 [Onlyoffice to Centos 7](https://helpcenter.onlyoffice.com/es/server/linux/document/linux-installation-centos.aspx)
 # Centos 7
-Procesador procesador de doble núcleo con una frecuencia de reloj de 2 GHz o superior
-RAM 2 GB or more < br/>
-HDD at least 40 GB of free space
-Requisitos adicionales at least 4 GB of swap
-OS RHEL 7 or CentOS 7
-Additional requirements
-PostgreSQL: version 9.1 or later
-NGINX: version 1.3.13 or later
-Node.js: version 8.12.0
-Redis
-RabbitMQ
+* Procesador procesador de doble núcleo con una frecuencia de reloj de 2 GHz o superior
+* RAM 2 GB or more <br />
+* HDD at least 40 GB of free space <br />
+* Requisitos adicionales at least 4 GB of swap <br />
+* OS RHEL 7 or CentOS 7 <br />
+* Additional requirements <br />
+* PostgreSQL: version 9.1 or later <br />
+* NGINX: version 1.3.13 or later <br />
+* Node.js: version 8.12.0 <br />
+* Redis <br />
+* RabbitMQ <br />
 ## NGINX 
 [official](http://nginx.org/en/linux_packages.html#RHEL-CentOS) 
 sudo yum install yum-utils
