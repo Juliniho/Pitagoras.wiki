@@ -12,6 +12,15 @@
 * Redis <br />
 * RabbitMQ <br />
 
+### NODE
+if you want delete <br />
+`yum remove nodejs`<br />
+`rm -rf bin/node bin/node-waf include/node lib/node lib/pkgconfig/nodejs.pc share/man/man1/node`<br />
+`rm -rf /usr/local/{lib/node{,/.npm,_modules},bin,share/man}/npm*`<br />
+install, sometimes is necesary reboot<br />
+`wget https://nodejs.org/dist/v8.12.0/node-v8.12.0-linux-x64.tar.gz` <br />
+`tar --strip-components 1 -xzvf node-v* -C /usr/local`<br />
+
 ### NGINX 
 [official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) <br />
 `yum -y install yum-utils` <br />
@@ -99,6 +108,8 @@ install Repo RPM <br />
 `yum -y install https://download.onlyoffice.com/repo/centos/main/noarch/onlyoffice-repo.noarch.rpm`<br />
 see the version P.e <br />
 `yum install onlyoffice-documentserver`<br />
+Reinstall is necesary one clean <br />
+`yum --enablerepo=onlyoffice clean metadata`<br />
 
 * Run dependent services and enable start of them on boot:<br />
 `service supervisord start`<br />
