@@ -59,10 +59,20 @@
 Install Repo RPM <br /> `yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`<br />
 `yum -y install postgresql11`<br />
 `yum -y install postgresql11-server`<br />
+
 Optionally initialize the database and enable automatic start <br />
 `/usr/pgsql-11/bin/postgresql-11-setup initdb`<br />
 `systemctl enable postgresql-11`<br />
 `systemctl start postgresql-11`<br />
+`sudo chkconfig postgresql-11 on`<br />
+
+Turn on the 'trust' authentication method for IPv4 and IPv6 localhost <br />
+`edit /var/lib/pgsql/data/pg_hba.conf`<br />
+Find the host all all 127.0.0.1/32 ident string and replace it with the following one:<br />
+> host    all             all             127.0.0.1/32            trust<br />
+Then find the host all all ::1/128 ident string and replace it with the following one:<br />
+> host    all             all             ::1/128                 trust<br />
+
 
 
  
