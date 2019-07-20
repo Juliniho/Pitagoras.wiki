@@ -28,5 +28,6 @@
 > gpgcheck=1 <br />
 > enabled=0 <br />
 > gpgkey=https://nginx.org/keys/nginx_signing.key <br />
+
 `sudo yum-config-manager --enable nginx-mainline` <br />
 `sudo yum install nginx`<br />
