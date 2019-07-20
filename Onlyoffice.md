@@ -1,4 +1,4 @@
-## [[Install CentOS 7]]  
+## [[Install Document Server CentOS 7]]  
 
 
 
