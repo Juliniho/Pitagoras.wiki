@@ -100,7 +100,7 @@ install Repo RPM <br />
 see the version P.e <br />
 `yum install onlyoffice-documentserver`<br />
 
-* Run dependent services and enable start of them on boot:
+* Run dependent services and enable start of them on boot:<br />
 `service supervisord start`<br />
 `systemctl enable supervisord`<br />
 `service nginx start`<br />
