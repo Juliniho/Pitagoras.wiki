@@ -5,7 +5,7 @@
 ## [[CentOS]] 
 ## [[NextCloud]] 
 ## [[Onlyoffice]]
-## [[ayuda]]  
+## [[Ayuda Linux-Windows]]  
 
 
 
