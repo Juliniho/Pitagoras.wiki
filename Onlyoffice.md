@@ -56,6 +56,13 @@
 `yum -y install epel-release` <br />
 
 ### PostgreSQL
-`Install Repo` <br /> `yum install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`<br />
+Install Repo RPM <br /> `yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`<br />
+`yum -y install postgresql11`<br />
+`yum -y install postgresql11-server`<br />
+Optionally initialize the database and enable automatic start <br />
+`/usr/pgsql-11/bin/postgresql-11-setup initdb`<br />
+`systemctl enable postgresql-11`<br />
+`systemctl start postgresql-11`<br />
+
 
  
