@@ -124,6 +124,15 @@ run script<br />
 > User: guest<br />
 > Password: guest<br />
 
+* Add rules firewall<br />
+`firewall-cmd --zone=public --add-port=80/tcp --permanent`<br />
+`firewall-cmd --zone=public --add-port=443/tcp --permanent`<br />
+`firewall-cmd --reload`<br />
+
+* disable SElinux<br />
+`edit /etc/selinux/config `<br />
+`SELINUX=disabled`<br />
+
 
 
 
