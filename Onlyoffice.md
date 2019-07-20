@@ -1,4 +1,3 @@
-
 ## [[Install CentOS 7]]  
 
 
