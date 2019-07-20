@@ -1,4 +1,4 @@
-[Onlyoffice to Centos 7](https://helpcenter.onlyoffice.com/es/server/linux/document/linux-installation-centos.aspx) <br />
+[Onlyoffice to Centos 7 edit 06/2019](https://helpcenter.onlyoffice.com/es/server/linux/document/linux-installation-centos.aspx) <br />
 # Centos 7
 * Procesador procesador de doble núcleo con una frecuencia de reloj de 2 GHz o superior
 * RAM 2 GB or more <br />
@@ -31,3 +31,4 @@
 
 `sudo yum-config-manager --enable nginx-mainline` <br />
 `sudo yum install nginx`<br />
+`see /etc/nginx/nginx.conf`
