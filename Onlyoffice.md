@@ -13,5 +13,5 @@
 * RabbitMQ <br />
 ## NGINX 
 [official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) <br />
-sudo yum install yum-utils <br />
+`sudo yum install yum-utils` <br />
 
