@@ -51,5 +51,6 @@
 >   keepalive_timeout   65;<br />
 >   #gzip               on;<br />
 >   include             /etc/nginx/conf.d/*.conf;<br />
-> }<br /><br />
+> }<br />
+
 `yum -y install epel-release` <br />
