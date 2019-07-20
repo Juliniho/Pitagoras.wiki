@@ -32,3 +32,23 @@
 `sudo yum-config-manager --enable nginx-mainline` <br />
 `sudo yum install nginx`<br /><br />
 `see the configuration in /etc/nginx/nginx.conf` <br />
+> user                    nginx;<br />
+> worker_processes      1;<br />
+> error_log             /var/log/nginx/error.log warn;<br />
+> pid                   /var/run/nginx.pid;<br />
+> events {<br />
+>   worker_connections  1024;<br />
+> }<br />
+> http {<br />
+>   include             /etc/nginx/mime.types;<br />
+>   default_type        application/octet-stream;<br />
+>   log_format          main  '$remote_addr - $remote_user [$time_local] "$request" '<br />
+>                             '$status $body_bytes_sent "$http_referer" '<br />
+>                             '"$http_user_agent" "$http_x_forwarded_for"';<br />
+>   access_log          /var/log/nginx/access.log  main;<br />
+>   sendfile            on;<br />
+>   #tcp_nopush         on;<br />
+>   keepalive_timeout   65;<br />
+>   #gzip               on;<br />
+>   include             /etc/nginx/conf.d/*.conf;<br />
+> }<br /><br />
