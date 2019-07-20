@@ -15,11 +15,19 @@
 `7.2`<br />
 `7.3`<br />
 
-Updates SO
-yum update -y
+Updates SO<br />
+`yum update -y`
 
-install some dependencies
-yum install -y epel-release yum-utils unzip curl wget \ bash-completion policycoreutils-python mlocate bzip2
+install some dependencies and EPEL repository<br />
+`yum install -y epel-release yum-utils unzip curl wget \ bash-completion policycoreutils-python mlocate bzip2`
 
-### Apache
+
+### Apache<br />
+`httpd -v `<br />
+or see which is your versions<br />
+`yum install -y httpd`<br />
+Active as service<br />
+`systemctl enable httpd.service`<br />
+`systemctl start httpd.service`<br />
+
 
