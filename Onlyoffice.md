@@ -70,6 +70,7 @@ Turn on the 'trust' authentication method for IPv4 and IPv6 localhost <br />
 `edit /var/lib/pgsql/data/pg_hba.conf`<br />
 Find the host all all 127.0.0.1/32 ident string and replace it with the following one:<br />
 > host    all             all             127.0.0.1/32            trust<br />
+
 Then find the host all all ::1/128 ident string and replace it with the following one:<br />
 > host    all             all             ::1/128                 trust<br />
 
