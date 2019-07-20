@@ -100,7 +100,31 @@ install Repo RPM <br />
 see the version P.e <br />
 `yum install onlyoffice-documentserver`<br />
 
-Run dependent services and enable start of them on boot:
+* Run dependent services and enable start of them on boot:
+`service supervisord start`<br />
+`systemctl enable supervisord`<br />
+`service nginx start`<br />
+`systemctl enable nginx`<br />
+
+* Configuring Document Server<br />
+run script<br />
+`documentserver-configure.sh`<br />
+
+> For PostgreSQL:<br />
+> Host: localhost<br />
+> Database: onlyoffice<br />
+> User: onlyoffice<br />
+> Password: onlyoffice<br />
+
+> For Redis:<br />
+> Host: localhost<br />
+
+> For RabbitMQ:<br />
+> Host: localhost<br />
+> User: guest<br />
+> Password: guest<br />
+
+
 
 
 
