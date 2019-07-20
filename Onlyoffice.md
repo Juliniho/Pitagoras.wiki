@@ -12,5 +12,18 @@
 * Redis <br />
 * RabbitMQ <br />
 ## NGINX 
-[official](http://nginx.org/en/linux_packages.html#RHEL-CentOS) 
+[official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) 
 sudo yum install yum-utils
+``[nginx-stable] <br />``
+``name=nginx stable repo <br />``
+``baseurl=http://nginx.org/packages/centos/$releasever/$basearch/ <br />``
+``gpgcheck=1 <br />``
+``enabled=1 <br />``
+``gpgkey=https://nginx.org/keys/nginx_signing.key <br />``
+
+``[nginx-mainline] <br />``
+``name=nginx mainline repo <br />``
+``baseurl=http://nginx.org/packages/mainline/centos/$releasever/$basearch/ <br />``
+``gpgcheck=1 <br />``
+``enabled=0 <br />``
+``gpgkey=https://nginx.org/keys/nginx_signing.key <br />``
