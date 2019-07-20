@@ -13,7 +13,7 @@
 * RabbitMQ <br />
 ### NGINX 
 [official  the repository](http://nginx.org/en/linux_packages.html#RHEL-CentOS) <br />
-`sudo yum install yum-utils` <br />
+`yum -y install yum-utils` <br />
 `edit /etc/yum.repos.d/nginx.repo and add this` <br />
 > [nginx-stable] <br />
 > name=nginx stable repo <br />
@@ -29,8 +29,8 @@
 > enabled=0 <br />
 > gpgkey=https://nginx.org/keys/nginx_signing.key <br />
 
-`sudo yum-config-manager --enable nginx-mainline` <br />
-`sudo yum install nginx`<br /><br />
+`yum-config-manager --enable nginx-mainline` <br />
+`yum -y install nginx`<br /><br />
 `see the configuration in /etc/nginx/nginx.conf` <br />
 > user                    nginx;<br />
 > worker_processes      1;<br />
@@ -52,3 +52,4 @@
 >   #gzip               on;<br />
 >   include             /etc/nginx/conf.d/*.conf;<br />
 > }<br /><br />
+`yum -y install epel-release` <br />
