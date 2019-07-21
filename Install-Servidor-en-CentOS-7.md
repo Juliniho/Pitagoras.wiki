@@ -32,3 +32,9 @@ Active as service<br />
 
 
 
+yum-config-manager repos --enable rhel-server-rhscl-7-eus-rpms
+- habilitar el manager
+yum-config-manager --enable remi-php72
+yum -y install php
+
+
