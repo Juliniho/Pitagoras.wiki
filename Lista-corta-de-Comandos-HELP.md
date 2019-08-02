@@ -5,3 +5,6 @@
 > mc
 
 > exit
+
+### Cambiar el hostname
+> hostnamectl set-hostname my.new-hostname.server
