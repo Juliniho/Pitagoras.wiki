@@ -1,5 +1,6 @@
 # Picatagoras linux
-## [[Comandos]] 
+## [[Comandos]]
+## [[Lista corta de Comandos HELP]]  
 ## [[Script Shell]] 
 ## [[SQL]] 
 ## [[CentOS]] 
