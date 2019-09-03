@@ -1,4 +1,7 @@
 `````
+#### Comando restart configuraccion ssl apache centos
+restorecon -RvF /etc/pki
+
 gpupdate /force.
 
 secureboot disabled
