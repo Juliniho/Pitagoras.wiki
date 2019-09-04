@@ -2,6 +2,9 @@
 #### Comando restart configuraccion ssl apache centos
 restorecon -RvF /etc/pki
 
+#### Certificadora
+/var/www/html/nextcloud/data/files_external/rootcerts.crt
+
 gpupdate /force.
 
 secureboot disabled
