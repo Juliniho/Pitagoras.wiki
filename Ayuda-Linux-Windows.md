@@ -1,4 +1,6 @@
 `````
+http://nginx.org/en/linux_packages.html
+
 #### Comando restart configuraccion ssl apache centos
 restorecon -RvF /etc/pki
 
